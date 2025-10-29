@@ -1,0 +1,6 @@
+engagement_studio.py is to fetch the engagement studio id output ll b list of ID s
+
+pass the list of ID s in the engaement_studio_automation.py a file ll b generated process that using process_files.py
+
+
+use upload script to upload the data to s3 to redshift
